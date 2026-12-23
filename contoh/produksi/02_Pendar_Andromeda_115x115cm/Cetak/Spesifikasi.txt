@@ -1,0 +1,32 @@
+ALTAIRA COLLECTION   /   SPESIFIKASI CETAK
+
+Pendar Andromeda
+Ukuran jadi     115 × 115 cm
+Ukuran potong   115 × 115 cm
+Ukuran cetak    115 × 115 cm
+Kelim tiap sisi 0 mm
+Bleed tiap sisi 0 mm
+Batas aman      10 mm dari tepi jadi, hanya panduan
+Bidang motif    100 × 100 cm
+Ubin cetak      20 × 20 cm
+Rotasi          0 derajat
+Skala ubin      100%
+Ubin utuh       5 × 5 = 25
+Posisi ubin     Tengah / X 0 mm / Y 0 mm
+Pinggiran       Pita Bintang 7.5 cm, atas, kanan, bawah, kiri
+Sudut           Bunga Lintang
+Raster opsional 6791 × 6791 px, 150 ppi
+Garis tertipis  0.260 mm
+
+WARNA RGB    /    Estimasi CMYK (%) tanpa profil ICC
+#10233B    RGB 16 / 35 / 59    CMYK 73 / 41 / 0 / 77
+#FFEBBF    RGB 255 / 235 / 191    CMYK 0 / 8 / 25 / 0
+#EDBA70    RGB 237 / 186 / 112    CMYK 0 / 22 / 53 / 7
+#DF7853    RGB 223 / 120 / 83    CMYK 0 / 46 / 63 / 13
+#29968C    RGB 41 / 150 / 140    CMYK 73 / 0 / 7 / 41
+
+CATATAN
+Cetak berkas Kain pada skala 100% tanpa penyesuaian otomatis.
+Kartu warna dan dokumen ini tidak dicetak sebagai bagian kain.
+Uji warna, ukuran, dan detail pada kain tujuan sebelum produksi.
+Kompensasi susut kain belum diterapkan.

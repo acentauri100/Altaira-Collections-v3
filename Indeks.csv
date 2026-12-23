@@ -1,0 +1,301 @@
+﻿Kode,Nama,Kategori,SVG
+M01,Saturnus,Planet & satelit,ALT-M01_Saturnus.svg
+M02,Bunga Lintang,Ornamen batik,ALT-M02_Bunga_Lintang.svg
+M03,Kembang Orbit,Ornamen batik,ALT-M03_Kembang_Orbit.svg
+M04,Sabit Lintang,Bulan & fase,ALT-M04_Sabit_Lintang.svg
+M05,Gerhana,Matahari & bintang,ALT-M05_Gerhana.svg
+M06,Komet,Komet & asteroid,ALT-M06_Komet.svg
+M07,Rasi Imaji,Rasi bintang,ALT-M07_Rasi_Imaji.svg
+M08,Galaksi,Galaksi & nebula,ALT-M08_Galaksi.svg
+M09,Surya Teratai,Matahari & bintang,ALT-M09_Surya_Teratai.svg
+M10,Surya Seruni,Matahari & bintang,ALT-M10_Surya_Seruni.svg
+M11,Surya Enam Daun,Matahari & bintang,ALT-M11_Surya_Enam_Daun.svg
+M12,Surya Jala,Matahari & bintang,ALT-M12_Surya_Jala.svg
+M13,Surya Semburat,Matahari & bintang,ALT-M13_Surya_Semburat.svg
+M14,Api Fajar,Matahari & bintang,ALT-M14_Api_Fajar.svg
+M15,Nyala Pusaran,Matahari & bintang,ALT-M15_Nyala_Pusaran.svg
+M16,Nyala Mahkota,Matahari & bintang,ALT-M16_Nyala_Mahkota.svg
+M17,Pijar Lima,Matahari & bintang,ALT-M17_Pijar_Lima.svg
+M18,Obor Surya,Matahari & bintang,ALT-M18_Obor_Surya.svg
+M19,Bintang Fajar,Matahari & bintang,ALT-M19_Bintang_Fajar.svg
+M20,Bintang Panca,Matahari & bintang,ALT-M20_Bintang_Panca.svg
+M21,Bintang Enam,Matahari & bintang,ALT-M21_Bintang_Enam.svg
+M22,Bintang Delapan,Matahari & bintang,ALT-M22_Bintang_Delapan.svg
+M23,Roda Lintang,Matahari & bintang,ALT-M23_Roda_Lintang.svg
+M24,Sinar Melati,Matahari & bintang,ALT-M24_Sinar_Melati.svg
+M25,Cincin Tujuh,Matahari & bintang,ALT-M25_Cincin_Tujuh.svg
+M26,Lingkar Pijar,Matahari & bintang,ALT-M26_Lingkar_Pijar.svg
+M27,Roda Lima,Matahari & bintang,ALT-M27_Roda_Lima.svg
+M28,Kelopak Cahaya,Matahari & bintang,ALT-M28_Kelopak_Cahaya.svg
+M29,Korona Delapan,Matahari & bintang,ALT-M29_Korona_Delapan.svg
+M30,Korona Dua Belas,Matahari & bintang,ALT-M30_Korona_Dua_Belas.svg
+M31,Korona Enam,Matahari & bintang,ALT-M31_Korona_Enam.svg
+M32,Korona Sepuluh,Matahari & bintang,ALT-M32_Korona_Sepuluh.svg
+M33,Korona Panjang,Matahari & bintang,ALT-M33_Korona_Panjang.svg
+M34,Lintang Utara,Matahari & bintang,ALT-M34_Lintang_Utara.svg
+M35,Lintang Seroja,Matahari & bintang,ALT-M35_Lintang_Seroja.svg
+M36,Lintang Senja,Matahari & bintang,ALT-M36_Lintang_Senja.svg
+M37,Lintang Gemilang,Matahari & bintang,ALT-M37_Lintang_Gemilang.svg
+M38,Sabit Mentari,Bulan & fase,ALT-M38_Sabit_Mentari.svg
+M39,Sabit Dini,Bulan & fase,ALT-M39_Sabit_Dini.svg
+M40,Sabit Rebah,Bulan & fase,ALT-M40_Sabit_Rebah.svg
+M41,Sabit Selatan,Bulan & fase,ALT-M41_Sabit_Selatan.svg
+M42,Sabit Mahkota,Bulan & fase,ALT-M42_Sabit_Mahkota.svg
+M43,Sabit Timur,Bulan & fase,ALT-M43_Sabit_Timur.svg
+M44,Bulan Tumbuh,Bulan & fase,ALT-M44_Bulan_Tumbuh.svg
+M45,Bulan Redup,Bulan & fase,ALT-M45_Bulan_Redup.svg
+M46,Bulan Tirus,Bulan & fase,ALT-M46_Bulan_Tirus.svg
+M47,Bulan Separuh,Bulan & fase,ALT-M47_Bulan_Separuh.svg
+M48,Bulan Susut,Bulan & fase,ALT-M48_Bulan_Susut.svg
+M49,Bulan Tua,Bulan & fase,ALT-M49_Bulan_Tua.svg
+M50,Tiga Hilal,Bulan & fase,ALT-M50_Tiga_Hilal.svg
+M51,Empat Hilal,Bulan & fase,ALT-M51_Empat_Hilal.svg
+M52,Lima Hilal,Bulan & fase,ALT-M52_Lima_Hilal.svg
+M53,Enam Hilal,Bulan & fase,ALT-M53_Enam_Hilal.svg
+M54,Tujuh Hilal,Bulan & fase,ALT-M54_Tujuh_Hilal.svg
+M55,Delapan Hilal,Bulan & fase,ALT-M55_Delapan_Hilal.svg
+M56,Rembulan Mekar,Bulan & fase,ALT-M56_Rembulan_Mekar.svg
+M57,Bulan Tangkai,Bulan & fase,ALT-M57_Bulan_Tangkai.svg
+M58,Bulan Wangi,Bulan & fase,ALT-M58_Bulan_Wangi.svg
+M59,Rembulan Soga,Bulan & fase,ALT-M59_Rembulan_Soga.svg
+M60,Sabit Bersemi,Bulan & fase,ALT-M60_Sabit_Bersemi.svg
+M61,Rembulan Awan,Bulan & fase,ALT-M61_Rembulan_Awan.svg
+M62,Merkurius,Planet & satelit,ALT-M62_Merkurius.svg
+M63,Kawah Bulan,Planet & satelit,ALT-M63_Kawah_Bulan.svg
+M64,Mars Berbatu,Planet & satelit,ALT-M64_Mars_Berbatu.svg
+M65,Io Berpendar,Planet & satelit,ALT-M65_Io_Berpendar.svg
+M66,Batu Ganimede,Planet & satelit,ALT-M66_Batu_Ganimede.svg
+M67,Saturnus Landai,Planet & satelit,ALT-M67_Saturnus_Landai.svg
+M68,Uranus Cincin,Planet & satelit,ALT-M68_Uranus_Cincin.svg
+M69,Gelang Neptunus,Planet & satelit,ALT-M69_Gelang_Neptunus.svg
+M70,Gelang Awan,Planet & satelit,ALT-M70_Gelang_Awan.svg
+M71,Saturnus Senja,Planet & satelit,ALT-M71_Saturnus_Senja.svg
+M72,Dua Pengiring,Planet & satelit,ALT-M72_Dua_Pengiring.svg
+M73,Tiga Pengiring,Planet & satelit,ALT-M73_Tiga_Pengiring.svg
+M74,Orbit Galilea,Planet & satelit,ALT-M74_Orbit_Galilea.svg
+M75,Orbit Lima,Planet & satelit,ALT-M75_Orbit_Lima.svg
+M76,Orbit Enam,Planet & satelit,ALT-M76_Orbit_Enam.svg
+M77,Bumi Khatulistiwa,Planet & satelit,ALT-M77_Bumi_Khatulistiwa.svg
+M78,Benua Fajar,Planet & satelit,ALT-M78_Benua_Fajar.svg
+M79,Samudra Biru,Planet & satelit,ALT-M79_Samudra_Biru.svg
+M80,Pesisir Mars,Planet & satelit,ALT-M80_Pesisir_Mars.svg
+M81,Benua Senja,Planet & satelit,ALT-M81_Benua_Senja.svg
+M82,Globe Tropis,Planet & satelit,ALT-M82_Globe_Tropis.svg
+M83,Globe Meridian,Planet & satelit,ALT-M83_Globe_Meridian.svg
+M84,Garis Bumi,Planet & satelit,ALT-M84_Garis_Bumi.svg
+M85,Globe Senja,Planet & satelit,ALT-M85_Globe_Senja.svg
+M86,Garis Kutub,Planet & satelit,ALT-M86_Garis_Kutub.svg
+M87,Tri Satelit,Planet & satelit,ALT-M87_Tri_Satelit.svg
+M88,Sekar Orbit,Planet & satelit,ALT-M88_Sekar_Orbit.svg
+M89,Planet Bermahkota,Planet & satelit,ALT-M89_Planet_Bermahkota.svg
+M90,Satelit Mekar,Planet & satelit,ALT-M90_Satelit_Mekar.svg
+M91,Tujuh Pengawal,Planet & satelit,ALT-M91_Tujuh_Pengawal.svg
+M92,Bumi dan Bulan,Planet & satelit,ALT-M92_Bumi_dan_Bulan.svg
+M93,Mars dan Phobos,Planet & satelit,ALT-M93_Mars_dan_Phobos.svg
+M94,Jupiter dan Io,Planet & satelit,ALT-M94_Jupiter_dan_Io.svg
+M95,Neptunus dan Triton,Planet & satelit,ALT-M95_Neptunus_dan_Triton.svg
+M96,Pluto dan Charon,Planet & satelit,ALT-M96_Pluto_dan_Charon.svg
+M97,Sabuk Jupiter,Planet & satelit,ALT-M97_Sabuk_Jupiter.svg
+M98,Awan Venus,Planet & satelit,ALT-M98_Awan_Venus.svg
+M99,Badai Raksasa,Planet & satelit,ALT-M99_Badai_Raksasa.svg
+M100,Planet Lembayung,Planet & satelit,ALT-M100_Planet_Lembayung.svg
+M101,Spiral Kembar,Galaksi & nebula,ALT-M101_Spiral_Kembar.svg
+M102,Spiral Tiga Lengan,Galaksi & nebula,ALT-M102_Spiral_Tiga_Lengan.svg
+M103,Pusaran Empat,Galaksi & nebula,ALT-M103_Pusaran_Empat.svg
+M104,Pusaran Lima,Galaksi & nebula,ALT-M104_Pusaran_Lima.svg
+M105,Pusaran Enam,Galaksi & nebula,ALT-M105_Pusaran_Enam.svg
+M106,Spiral Delapan,Galaksi & nebula,ALT-M106_Spiral_Delapan.svg
+M107,Galaksi Cakram,Galaksi & nebula,ALT-M107_Galaksi_Cakram.svg
+M108,Cakram Fajar,Galaksi & nebula,ALT-M108_Cakram_Fajar.svg
+M109,Galaksi Tepian,Galaksi & nebula,ALT-M109_Galaksi_Tepian.svg
+M110,Galaksi Lensa,Galaksi & nebula,ALT-M110_Galaksi_Lensa.svg
+M111,Cakram Biru,Galaksi & nebula,ALT-M111_Cakram_Biru.svg
+M112,Cakram Senja,Galaksi & nebula,ALT-M112_Cakram_Senja.svg
+M113,Nebula Seruni,Galaksi & nebula,ALT-M113_Nebula_Seruni.svg
+M114,Nebula Berlapis,Galaksi & nebula,ALT-M114_Nebula_Berlapis.svg
+M115,Nebula Mekar,Galaksi & nebula,ALT-M115_Nebula_Mekar.svg
+M116,Nebula Gelombang,Galaksi & nebula,ALT-M116_Nebula_Gelombang.svg
+M117,Nebula Karang,Galaksi & nebula,ALT-M117_Nebula_Karang.svg
+M118,Nebula Sekar,Galaksi & nebula,ALT-M118_Nebula_Sekar.svg
+M119,Nebula Sayap,Galaksi & nebula,ALT-M119_Nebula_Sayap.svg
+M120,Nebula Pita,Galaksi & nebula,ALT-M120_Nebula_Pita.svg
+M121,Nebula Kupu,Galaksi & nebula,ALT-M121_Nebula_Kupu.svg
+M122,Nebula Jam Pasir,Galaksi & nebula,ALT-M122_Nebula_Jam_Pasir.svg
+M123,Nebula Layang,Galaksi & nebula,ALT-M123_Nebula_Layang.svg
+M124,Nebula Kembar,Galaksi & nebula,ALT-M124_Nebula_Kembar.svg
+M125,Komet Fajar,Komet & asteroid,ALT-M125_Komet_Fajar.svg
+M126,Komet Ganda,Komet & asteroid,ALT-M126_Komet_Ganda.svg
+M127,Ekor Terbelah,Komet & asteroid,ALT-M127_Ekor_Terbelah.svg
+M128,Ekor Lintang,Komet & asteroid,ALT-M128_Ekor_Lintang.svg
+M129,Komet Jingga,Komet & asteroid,ALT-M129_Komet_Jingga.svg
+M130,Hujan Meteor,Komet & asteroid,ALT-M130_Hujan_Meteor.svg
+M131,Luncur Api,Komet & asteroid,ALT-M131_Luncur_Api.svg
+M132,Meteor Timur,Komet & asteroid,ALT-M132_Meteor_Timur.svg
+M133,Tiga Lintasan,Komet & asteroid,ALT-M133_Tiga_Lintasan.svg
+M134,Pijar Serentak,Komet & asteroid,ALT-M134_Pijar_Serentak.svg
+M135,Sabuk Asteroid,Komet & asteroid,ALT-M135_Sabuk_Asteroid.svg
+M136,Awan Batuan,Komet & asteroid,ALT-M136_Awan_Batuan.svg
+M137,Gugus Enam,Komet & asteroid,ALT-M137_Gugus_Enam.svg
+M138,Debu Pengorbit,Komet & asteroid,ALT-M138_Debu_Pengorbit.svg
+M139,Gugus Delapan,Komet & asteroid,ALT-M139_Gugus_Delapan.svg
+M140,Komet Melengkung,Komet & asteroid,ALT-M140_Komet_Melengkung.svg
+M141,Ekor Sapu,Komet & asteroid,ALT-M141_Ekor_Sapu.svg
+M142,Komet Buluh,Komet & asteroid,ALT-M142_Komet_Buluh.svg
+M143,Ekor Perak,Komet & asteroid,ALT-M143_Ekor_Perak.svg
+M144,Orion,Rasi bintang,ALT-M144_Orion.svg
+M145,Biduk,Rasi bintang,ALT-M145_Biduk.svg
+M146,Salib Selatan,Rasi bintang,ALT-M146_Salib_Selatan.svg
+M147,Skorpio,Rasi bintang,ALT-M147_Skorpio.svg
+M148,Kursi Kasiopeia,Rasi bintang,ALT-M148_Kursi_Kasiopeia.svg
+M149,Mahkota Utara,Rasi bintang,ALT-M149_Mahkota_Utara.svg
+M150,Burung Bangau,Rasi bintang,ALT-M150_Burung_Bangau.svg
+M151,Lira,Rasi bintang,ALT-M151_Lira.svg
+M152,Singa Langit,Rasi bintang,ALT-M152_Singa_Langit.svg
+M153,Elang Terbang,Rasi bintang,ALT-M153_Elang_Terbang.svg
+M154,Rusa Malam,Rasi bintang,ALT-M154_Rusa_Malam.svg
+M155,Piala Langit,Rasi bintang,ALT-M155_Piala_Langit.svg
+M156,Sayap Timur,Rasi bintang,ALT-M156_Sayap_Timur.svg
+M157,Rasi Pancing,Rasi bintang,ALT-M157_Rasi_Pancing.svg
+M158,Sayap Layang,Rasi bintang,ALT-M158_Sayap_Layang.svg
+M159,Layar Selatan,Rasi bintang,ALT-M159_Layar_Selatan.svg
+M160,Ikan Kembar,Rasi bintang,ALT-M160_Ikan_Kembar.svg
+M161,Naga Laut,Rasi bintang,ALT-M161_Naga_Laut.svg
+M162,Perahu Bintang,Rasi bintang,ALT-M162_Perahu_Bintang.svg
+M163,Kuda Laut,Rasi bintang,ALT-M163_Kuda_Laut.svg
+M164,Panah Langit,Rasi bintang,ALT-M164_Panah_Langit.svg
+M165,Rasi Perisai,Rasi bintang,ALT-M165_Rasi_Perisai.svg
+M166,Kupu Langit,Rasi bintang,ALT-M166_Kupu_Langit.svg
+M167,Bukit Kembar,Rasi bintang,ALT-M167_Bukit_Kembar.svg
+M168,Timbangan,Rasi bintang,ALT-M168_Timbangan.svg
+M169,Kura Langit,Rasi bintang,ALT-M169_Kura_Langit.svg
+M170,Rasi Anggrek,Rasi bintang,ALT-M170_Rasi_Anggrek.svg
+M171,Gunung Bintang,Rasi bintang,ALT-M171_Gunung_Bintang.svg
+M172,Burung Merak,Rasi bintang,ALT-M172_Burung_Merak.svg
+M173,Astrolab Rete,Instrumen falak,ALT-M173_Astrolab_Rete.svg
+M174,Astrolab Sekar,Instrumen falak,ALT-M174_Astrolab_Sekar.svg
+M175,Astrolab Lintang,Instrumen falak,ALT-M175_Astrolab_Lintang.svg
+M176,Kompas Delapan,Instrumen falak,ALT-M176_Kompas_Delapan.svg
+M177,Kompas Dua Belas,Instrumen falak,ALT-M177_Kompas_Dua_Belas.svg
+M178,Bola Meridian,Instrumen falak,ALT-M178_Bola_Meridian.svg
+M179,Jam Bintang,Instrumen falak,ALT-M179_Jam_Bintang.svg
+M180,Kompas Kiblat,Instrumen falak,ALT-M180_Kompas_Kiblat.svg
+M181,Rubu Mujayyab,Instrumen falak,ALT-M181_Rubu_Mujayyab.svg
+M182,Kuadran Sudut,Instrumen falak,ALT-M182_Kuadran_Sudut.svg
+M183,Kuadran Bidik,Instrumen falak,ALT-M183_Kuadran_Bidik.svg
+M184,Teleskop Refraktor,Instrumen falak,ALT-M184_Teleskop_Refraktor.svg
+M185,Teleskop Pencari,Instrumen falak,ALT-M185_Teleskop_Pencari.svg
+M186,Antena Radio,Instrumen falak,ALT-M186_Antena_Radio.svg
+M187,Jam Matahari,Instrumen falak,ALT-M187_Jam_Matahari.svg
+M188,Kubah Observatorium,Instrumen falak,ALT-M188_Kubah_Observatorium.svg
+M189,Bola Armiler,Instrumen falak,ALT-M189_Bola_Armiler.svg
+M190,Jam Pasir,Instrumen falak,ALT-M190_Jam_Pasir.svg
+M191,Piringan Transit,Instrumen falak,ALT-M191_Piringan_Transit.svg
+M192,Teropong Binokular,Instrumen falak,ALT-M192_Teropong_Binokular.svg
+M193,Kawung Empat,Ornamen batik,ALT-M193_Kawung_Empat.svg
+M194,Kawung Lima,Ornamen batik,ALT-M194_Kawung_Lima.svg
+M195,Kawung Enam,Ornamen batik,ALT-M195_Kawung_Enam.svg
+M196,Kawung Delapan,Ornamen batik,ALT-M196_Kawung_Delapan.svg
+M197,Kawung Sepuluh,Ornamen batik,ALT-M197_Kawung_Sepuluh.svg
+M198,Kawung Mekar,Ornamen batik,ALT-M198_Kawung_Mekar.svg
+M199,Ceplok Intan,Ornamen batik,ALT-M199_Ceplok_Intan.svg
+M200,Ceplok Panca,Ornamen batik,ALT-M200_Ceplok_Panca.svg
+M201,Ceplok Madya,Ornamen batik,ALT-M201_Ceplok_Madya.svg
+M202,Ceplok Surya,Ornamen batik,ALT-M202_Ceplok_Surya.svg
+M203,Ceplok Sari,Ornamen batik,ALT-M203_Ceplok_Sari.svg
+M204,Ceplok Kencana,Ornamen batik,ALT-M204_Ceplok_Kencana.svg
+M205,Teratai Empat,Ornamen batik,ALT-M205_Teratai_Empat.svg
+M206,Teratai Daun,Ornamen batik,ALT-M206_Teratai_Daun.svg
+M207,Melati Bulan,Ornamen batik,ALT-M207_Melati_Bulan.svg
+M208,Seruni Langit,Ornamen batik,ALT-M208_Seruni_Langit.svg
+M209,Seruni Sore,Ornamen batik,ALT-M209_Seruni_Sore.svg
+M210,Padma Mekar,Ornamen batik,ALT-M210_Padma_Mekar.svg
+M211,Sulur Kiri,Ornamen batik,ALT-M211_Sulur_Kiri.svg
+M212,Sulur Tumbuh,Ornamen batik,ALT-M212_Sulur_Tumbuh.svg
+M213,Sulur Kanan,Ornamen batik,ALT-M213_Sulur_Kanan.svg
+M214,Sulur Melati,Ornamen batik,ALT-M214_Sulur_Melati.svg
+M215,Sulur Jati,Ornamen batik,ALT-M215_Sulur_Jati.svg
+M216,Sulur Teduh,Ornamen batik,ALT-M216_Sulur_Teduh.svg
+M217,Sekar Tanjung,Ornamen batik,ALT-M217_Sekar_Tanjung.svg
+M218,Sekar Ukel,Ornamen batik,ALT-M218_Sekar_Ukel.svg
+M219,Sekar Candra,Ornamen batik,ALT-M219_Sekar_Candra.svg
+M220,Sekar Gulung,Ornamen batik,ALT-M220_Sekar_Gulung.svg
+M221,Sekar Delapan,Ornamen batik,ALT-M221_Sekar_Delapan.svg
+M222,Sekar Ikal,Ornamen batik,ALT-M222_Sekar_Ikal.svg
+M223,Lereng Daun,Ornamen batik,ALT-M223_Lereng_Daun.svg
+M224,Lereng Pucuk,Ornamen batik,ALT-M224_Lereng_Pucuk.svg
+M225,Lereng Intan,Ornamen batik,ALT-M225_Lereng_Intan.svg
+M226,Lereng Jati,Ornamen batik,ALT-M226_Lereng_Jati.svg
+M227,Lereng Padi,Ornamen batik,ALT-M227_Lereng_Padi.svg
+M228,Lereng Ikal,Ornamen batik,ALT-M228_Lereng_Ikal.svg
+M229,Kuncup Ukel,Ornamen batik,ALT-M229_Kuncup_Ukel.svg
+M230,Kuncup Kembar,Ornamen batik,ALT-M230_Kuncup_Kembar.svg
+M231,Cecek Rapat,Isen-isen,ALT-M231_Cecek_Rapat.svg
+M232,Cecek Belah,Isen-isen,ALT-M232_Cecek_Belah.svg
+M233,Cecek Berselang,Isen-isen,ALT-M233_Cecek_Berselang.svg
+M234,Cecek Kelopak,Isen-isen,ALT-M234_Cecek_Kelopak.svg
+M235,Cecek Silang,Isen-isen,ALT-M235_Cecek_Silang.svg
+M236,Cecek Enam,Isen-isen,ALT-M236_Cecek_Enam.svg
+M237,Cecek Pitu,Isen-isen,ALT-M237_Cecek_Pitu.svg
+M238,Cecek Delapan,Isen-isen,ALT-M238_Cecek_Delapan.svg
+M239,Cecek Sepuluh,Isen-isen,ALT-M239_Cecek_Sepuluh.svg
+M240,Cecek Roda,Isen-isen,ALT-M240_Cecek_Roda.svg
+M241,Sawut Lurus,Isen-isen,ALT-M241_Sawut_Lurus.svg
+M242,Sawut Sirip,Isen-isen,ALT-M242_Sawut_Sirip.svg
+M243,Sawut Ombak,Isen-isen,ALT-M243_Sawut_Ombak.svg
+M244,Sawut Kipas,Isen-isen,ALT-M244_Sawut_Kipas.svg
+M245,Cecek Sawut,Isen-isen,ALT-M245_Cecek_Sawut.svg
+M246,Ukel Mini,Isen-isen,ALT-M246_Ukel_Mini.svg
+M247,Bintang Titik,Isen-isen,ALT-M247_Bintang_Titik.svg
+M248,Mata Air,Isen-isen,ALT-M248_Mata_Air.svg
+M249,Intan Titik,Isen-isen,ALT-M249_Intan_Titik.svg
+M250,Lintas Cecek,Isen-isen,ALT-M250_Lintas_Cecek.svg
+M251,Sisik Polos,Isen-isen,ALT-M251_Sisik_Polos.svg
+M252,Sisik Melik,Isen-isen,ALT-M252_Sisik_Melik.svg
+M253,Sisik Ganda,Isen-isen,ALT-M253_Sisik_Ganda.svg
+M254,Sisik Sirip,Isen-isen,ALT-M254_Sisik_Sirip.svg
+M255,Sisik Bintang,Isen-isen,ALT-M255_Sisik_Bintang.svg
+M256,Pancar Lima,Isen-isen,ALT-M256_Pancar_Lima.svg
+M257,Pancar Enam,Isen-isen,ALT-M257_Pancar_Enam.svg
+M258,Pancar Tujuh,Isen-isen,ALT-M258_Pancar_Tujuh.svg
+M259,Pancar Delapan,Isen-isen,ALT-M259_Pancar_Delapan.svg
+M260,Pancar Sembilan,Isen-isen,ALT-M260_Pancar_Sembilan.svg
+M261,Pucuk Empat,Isen-isen,ALT-M261_Pucuk_Empat.svg
+M262,Daun Mata,Isen-isen,ALT-M262_Daun_Mata.svg
+M263,Pucuk Intan,Isen-isen,ALT-M263_Pucuk_Intan.svg
+M264,Daun Ranting,Isen-isen,ALT-M264_Daun_Ranting.svg
+M265,Daun Sari,Isen-isen,ALT-M265_Daun_Sari.svg
+M266,Pusaran Cecek,Isen-isen,ALT-M266_Pusaran_Cecek.svg
+M267,Putar Kecil,Isen-isen,ALT-M267_Putar_Kecil.svg
+M268,Putar Rapat,Isen-isen,ALT-M268_Putar_Rapat.svg
+M269,Pilin Cahaya,Isen-isen,ALT-M269_Pilin_Cahaya.svg
+M270,Pilin Panjang,Isen-isen,ALT-M270_Pilin_Panjang.svg
+M271,Gigi Garis,Isen-isen,ALT-M271_Gigi_Garis.svg
+M272,Biji Padi,Isen-isen,ALT-M272_Biji_Padi.svg
+M273,Sawut Miring,Isen-isen,ALT-M273_Sawut_Miring.svg
+M274,Titik Silang,Isen-isen,ALT-M274_Titik_Silang.svg
+M275,Intan Kecil,Isen-isen,ALT-M275_Intan_Kecil.svg
+M276,Ukel Tiga,Isen-isen,ALT-M276_Ukel_Tiga.svg
+M277,Ukel Empat,Isen-isen,ALT-M277_Ukel_Empat.svg
+M278,Ukel Lima,Isen-isen,ALT-M278_Ukel_Lima.svg
+M279,Ukel Enam,Isen-isen,ALT-M279_Ukel_Enam.svg
+M280,Ukel Tujuh,Isen-isen,ALT-M280_Ukel_Tujuh.svg
+M281,Tumpal Daun,Pinggiran kain,ALT-M281_Tumpal_Daun.svg
+M282,Tumpal Padi,Pinggiran kain,ALT-M282_Tumpal_Padi.svg
+M283,Tumpal Intan,Pinggiran kain,ALT-M283_Tumpal_Intan.svg
+M284,Tumpal Sirip,Pinggiran kain,ALT-M284_Tumpal_Sirip.svg
+M285,Tumpal Sari,Pinggiran kain,ALT-M285_Tumpal_Sari.svg
+M286,Pita Bintang,Pinggiran kain,ALT-M286_Pita_Bintang.svg
+M287,Pita Ukel,Pinggiran kain,ALT-M287_Pita_Ukel.svg
+M288,Pita Surya,Pinggiran kain,ALT-M288_Pita_Surya.svg
+M289,Pita Gelung,Pinggiran kain,ALT-M289_Pita_Gelung.svg
+M290,Pita Sinar,Pinggiran kain,ALT-M290_Pita_Sinar.svg
+M291,Lis Sekar,Pinggiran kain,ALT-M291_Lis_Sekar.svg
+M292,Lis Soga,Pinggiran kain,ALT-M292_Lis_Soga.svg
+M293,Lis Intan,Pinggiran kain,ALT-M293_Lis_Intan.svg
+M294,Lis Matahari,Pinggiran kain,ALT-M294_Lis_Matahari.svg
+M295,Lis Lintang,Pinggiran kain,ALT-M295_Lis_Lintang.svg
+M296,Sulur Ombak,Pinggiran kain,ALT-M296_Sulur_Ombak.svg
+M297,Ombak Daun,Pinggiran kain,ALT-M297_Ombak_Daun.svg
+M298,Ombak Intan,Pinggiran kain,ALT-M298_Ombak_Intan.svg
+M299,Sulur Air,Pinggiran kain,ALT-M299_Sulur_Air.svg
+M300,Ombak Tunas,Pinggiran kain,ALT-M300_Ombak_Tunas.svg

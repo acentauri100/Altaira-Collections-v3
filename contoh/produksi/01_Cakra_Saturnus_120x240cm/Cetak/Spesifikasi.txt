@@ -1,0 +1,32 @@
+ALTAIRA COLLECTION   /   SPESIFIKASI CETAK
+
+Cakra Saturnus
+Ukuran jadi     120 × 240 cm
+Ukuran potong   120 × 240 cm
+Ukuran cetak    120 × 240 cm
+Kelim tiap sisi 0 mm
+Bleed tiap sisi 0 mm
+Batas aman      10 mm dari tepi jadi, hanya panduan
+Bidang motif    120 × 240 cm
+Ubin cetak      20 × 20 cm
+Rotasi          0 derajat
+Skala ubin      100%
+Ubin utuh       6 × 12 = 72
+Posisi ubin     Tengah / X 0 mm / Y 0 mm
+Pinggiran       Tanpa pinggiran
+Sudut           Tanpa motif sudut
+Raster opsional 7087 × 14173 px, 150 ppi
+Garis tertipis  0.450 mm
+
+WARNA RGB    /    Estimasi CMYK (%) tanpa profil ICC
+#10233B    RGB 16 / 35 / 59    CMYK 73 / 41 / 0 / 77
+#D7A454    RGB 215 / 164 / 84    CMYK 0 / 24 / 61 / 16
+#F5E6C4    RGB 245 / 230 / 196    CMYK 0 / 6 / 20 / 4
+#237D7B    RGB 35 / 125 / 123    CMYK 72 / 0 / 2 / 51
+#BE593D    RGB 190 / 89 / 61    CMYK 0 / 53 / 68 / 25
+
+CATATAN
+Cetak berkas Kain pada skala 100% tanpa penyesuaian otomatis.
+Kartu warna dan dokumen ini tidak dicetak sebagai bagian kain.
+Uji warna, ukuran, dan detail pada kain tujuan sebelum produksi.
+Kompensasi susut kain belum diterapkan.
