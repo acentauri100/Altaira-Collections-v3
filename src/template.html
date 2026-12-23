@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102337"><title>Altaira Collection • Studio Batik 5.1</title>
+<style>/*STYLE*/</style></head><body>
+<header>
+<div class="brand"><svg viewBox="-31 -31 62 62" width="40" height="40" aria-hidden="true"><g id="emblem"></g><circle r="4" fill="#ffdc98"/></svg><div>ALTAIRA<small>COLLECTION</small></div></div>
+<div class="cluster leftTools"><button data-a="files" id="filemenu">Berkas <i data-i="ChevronDown"></i></button><i class="sep"></i><button data-a="undo" title="Urungkan (Ctrl+Z)" data-i="Undo2"></button><button data-a="redo" title="Ulangi (Ctrl+Y)" data-i="Redo2"></button></div>
+<button data-a="rename" id="titleBtn" title="Ubah nama proyek"><span id="title"></span><i data-i="Pencil"></i></button>
+<div class="cluster rightTools"><button data-a="help" data-i="CircleHelp" title="Panduan dan pintasan (?)"></button><button data-a="fabric" id="fabricBtn" title="Kain &amp; Cetak (K)"><i data-i="Ruler"></i><span>Kain &amp; Cetak</span></button><button data-a="product" id="productBtn" title="Foto Produk (U)"><i data-i="Image"></i><span>Foto Produk</span></button><button data-a="dress" id="dressBtn" title="Mockup 3D (J)"><i data-i="Shirt"></i><span>Mockup 3D</span></button><button data-a="save" class="outline" title="Unduh proyek dan katalog (Ctrl+S)"><i data-i="Save"></i><span>Simpan</span></button><button data-a="export" class="gold" title="Unduh SVG skala 1:1"><i data-i="Download"></i>Ekspor SVG</button></div>
+</header>
+<main>
+<aside id="catalog">
+<div class="sidehead"><h2>Katalog motif</h2><div class="cluster"><button data-a="import" title="Impor motif SVG" data-i="FolderInput"></button><button data-a="browse" title="Jelajahi katalog lengkap" data-i="Expand"></button></div></div>
+<div class="photo-row"><button data-a="photo" class="photo-btn full"><i data-i="ImagePlus"></i>Gambar ke Motif</button></div>
+<div class="tabs"><button id="original" data-a="original">Bawaan</button><button id="mine" data-a="mine">Milik saya</button></div>
+<label class="search"><i data-i="Search"></i><input id="query" type="search" placeholder="Cari nama atau kode…" aria-label="Cari motif"></label>
+<div class="catfilter"><select id="filter" aria-label="Kategori motif"></select><button data-a="faves" title="Tampilkan favorit" data-i="Heart"></button></div>
+<div class="scroll" id="catalogScroll"><div id="cards"></div></div>
+<div id="pages"></div><div class="catfoot"><button data-a="catalogSave" class="primary full"><i data-i="BookmarkPlus"></i>Simpan ke katalog</button></div>
+</aside>
+<div class="workspace">
+<div class="canvasbar">
+<button data-a="toggleL" data-i="PanelLeft" title="Tampilkan atau sembunyikan katalog"></button>
+<button data-a="setup" id="size" title="Atur ukuran lembar kerja"></button><span class="spacer"></span>
+<button data-a="loom" id="weaveBtn" title="Susun Pola (W)"><i data-i="Blocks"></i><span>Susun Pola</span></button>
+<button data-a="wrap" id="wrapBtn" title="Sambung tepi otomatis" data-i="Repeat2" aria-label="Sambung tepi otomatis"></button>
+<button data-a="grid" title="Kisi (G)"><i data-i="Grid3X3"></i><span>Kisi</span></button>
+<button data-a="guides" title="Tumpuan (T)"><i data-i="Waypoints"></i><span>Tumpuan</span></button>
+<button data-a="snap" title="Lekatkan ke titik tumpu atau kisi (M)" data-i="Magnet"></button>
+<i class="sep"></i>
+<button data-a="repeat" title="Periksa pengulangan 3 × 3 (R)"><i data-i="LayoutGrid"></i><span>Ulang 3×3</span></button>
+<button data-a="toggleR" data-i="PanelRight" title="Tampilkan atau sembunyikan properti"></button>
+</div>
+<div id="studio"><div id="rX"></div><div id="rY"></div><div id="unit">cm</div>
+<div id="toolbox"></div><div id="space" tabindex="0" aria-label="Kanvas vektor">
+<svg id="paper" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" stroke-linecap="round" stroke-linejoin="round"><rect id="bg"></rect><g id="art"></g><g id="guide"></g></svg>
+<svg id="hud" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" stroke-linecap="round" stroke-linejoin="round"></svg>
+</div>
+<div class="zoom"><button data-a="minus" title="Perkecil" data-i="Minus"></button><button data-a="reset" title="Kembali ke ukuran pas" id="zoom"></button><button data-a="plus" title="Perbesar" data-i="Plus"></button><i class="sep"></i><button data-a="fit" title="Paskan lembar (0)" data-i="Maximize"></button></div>
+<div id="drawbar" hidden></div></div>
+<div class="palette"><div id="swatches"></div><div id="palname"><i data-i="Palette"></i>Palet Malam</div></div>
+</div>
+<aside id="inspect"><div class="scroll" id="props"></div>
+<section id="layers"><div class="sidehead"><h2>Lapisan <small id="nLayers"></small></h2><div class="cluster"><button data-a="up" data-i="ChevronUp" title="Naikkan lapisan"></button><button data-a="down" data-i="ChevronDown" title="Turunkan lapisan"></button><button data-a="delete" data-i="Trash2" title="Hapus pilihan (Del)"></button></div></div><div id="stack" class="scroll"></div></section>
+</aside>
+</main>
+<footer><span id="hint"></span><span class="spacer"></span><span id="coords"></span><i class="sep"></i><span id="status"></span></footer>
+<div id="dropdown" hidden></div><dialog id="modal"></dialog><dialog id="collection"></dialog><dialog id="photoDlg"></dialog><dialog id="loom"></dialog><dialog id="loomPicker"></dialog><dialog id="fabricBox"></dialog><dialog id="dressBox"></dialog><dialog id="productBox"></dialog><input type="file" id="picker" hidden>
+<div id="toast" role="status" hidden></div>
+<script id="productSheets" type="application/json">/*PLATES*/</script>
+<script id="assets" type="application/json">/*ASSETS*/</script>
+<script>
+'use strict';
+const icons=/*ICONS*/;
+/*SCRIPTS*/
+</script>
+<!-- Lucide icons
+/*LICENSE*/
+--></body></html>

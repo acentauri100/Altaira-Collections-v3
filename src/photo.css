@@ -1,0 +1,31 @@
+.localNote{font-size:12px;display:flex;align-items:center;gap:6px;color:var(--em);margin-left:4px}
+#photoDlg.dragover{outline:4px solid #36ac95;outline-offset:-5px}
+#photoDlg[open]{height:min(704px,94dvh)}
+.traceGrid{display:grid;grid-template-columns:minmax(0,1fr) 276px;min-height:0;flex:1}
+.traceMain{display:flex;flex-direction:column;padding:17px 23px 18px;background:#f7f9fa;min-width:0;overflow:auto}
+.traceBar,.traceFoot,.traceMeta,.traceLabel{display:flex;gap:10px;align-items:center}
+.traceBar{margin-bottom:11px;flex-wrap:wrap}.traceBar button:first-child{padding:9px 14px;border:1px solid #bcdfd6}
+.tracePair{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;min-height:200px}
+.tracePair>div{display:flex;flex-direction:column;min-width:0}
+.traceLabel{font-size:13px;font-weight:600;justify-content:space-between;height:36px}
+.traceLabel span,.traceLabel button{font-size:12px;font-weight:400;color:var(--dim)}
+.traceLabel button{padding:4px}.traceLabel button svg{width:14px}
+.tracePane{position:relative;background:#102338;border-radius:11px;overflow:hidden;flex:1;box-shadow:inset 0 0 0 1px #19324816}
+#traceBefore{background:#061025}
+.tracePane.bright{background:#fff}
+.tracePane .sample,.tracePane img,.tracePane canvas{position:absolute;display:block;inset:0;width:100%;height:100%;object-fit:contain}
+.traceMeta{min-height:43px;color:var(--dim);font-size:12px;font-variant-numeric:tabular-nums}
+#traceInfo.warning{color:#a23927;font-weight:600}
+#traceColors{margin:0}#traceColors span{height:17px;width:17px}
+.traceTip{color:#455a6b;border-top:1px solid var(--line);padding-top:12px;font-size:12px;line-height:1.55}
+#traceSettings{padding:18px 21px;border-left:1px solid var(--line);min-width:0}
+#traceSettings label{display:block;font-size:12.5px;font-weight:600;margin:0 0 12px}
+#traceSettings select,#traceSettings input[type=text]{display:block;width:100%;margin-top:5px;font-weight:400}
+#traceSettings input{accent-color:var(--em)}#traceSettings input[type=range]{margin:7px 0 0;padding:0;display:block;width:100%;height:15px}
+#traceSettings output{float:right;color:var(--em)}
+#traceSettings .traceCheck{display:flex;align-items:center;font-size:12px;font-weight:400;gap:7px;margin-top:-5px}
+#traceSettings .traceCheck input{margin:0}#traceSettings .traceNumber{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#traceCm{width:75px;font-weight:400}
+.traceFoot{padding:13px 22px;border-top:1px solid var(--line);flex-wrap:wrap}.traceFoot button{padding:10px 15px}
+@media(max-width:900px){.traceGrid{grid-template-columns:minmax(0,1fr) 235px}.traceMain,#traceSettings{padding:12px}.traceBar .minor{display:none}.traceMeta{flex-wrap:wrap;margin:9px 0}.tracePair{gap:9px}.traceFoot{gap:6px;padding:9px}.traceFoot button{padding:9px;font-size:12px}}
+@media(max-width:690px){.traceGrid{display:block;overflow:auto}.traceMain{overflow:visible}.tracePair{min-height:220px}.localNote,.traceLabel span{display:none}.traceFoot button{font-size:11px;padding:7px 4px;gap:3px}.traceFoot .ic{display:none}.traceFoot .spacer{display:none}.traceFoot{justify-content:space-evenly}.traceBar button{font-size:12px;padding:7px!important}.traceBar{gap:2px}.traceLabel{font-size:12px}.traceLabel button{font-size:0}}

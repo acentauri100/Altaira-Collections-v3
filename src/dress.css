@@ -1,0 +1,51 @@
+#dressBtn{border:1px solid #e7bd775c;color:#f7d298}
+#titleBtn{position:static;transform:none;min-width:0;flex:1;margin:auto;max-width:24%}
+.rightTools,.leftTools{flex:none}
+#dressBox{width:min(1480px,97vw);height:min(96dvh,990px);padding:0;overflow:hidden;max-height:none;max-width:none}
+#dressBox[open]{display:flex;flex-direction:column}
+#dressBox .cfBrand{min-width:0;margin-right:18px}
+#dressBox .cfHead{flex:none}
+#drCaption{font-weight:600;color:var(--dim)}
+.drMain{display:grid;min-height:0;flex:1;grid-template-columns:220px minmax(0,1fr) 305px}
+#drMenu,#drConfig{min-width:0;overscroll-behavior:contain;overflow-y:auto;background:white;display:block}
+#drMenu{padding:0 12px 20px}
+#drMenu h3{display:flex;align-items:center;gap:10px;position:sticky;top:0;background:white;margin:0;padding:16px 7px 10px;font-size:15px}
+#drMenu h3 span{border-radius:20px;padding:1px 8px;font-size:12px;background:var(--hl);color:var(--em)}
+#drMenu h4{color:var(--dim);text-transform:uppercase;letter-spacing:1.3px;font-size:10.5px;margin:12px 6px 7px}
+#drMenu button{width:100%;padding:7px 10px;justify-content:space-between;font-weight:500}
+#drMenu button[aria-pressed="false"] svg{visibility:hidden}
+#drMenu button[aria-pressed="true"]{background:var(--hl);color:var(--em);font-weight:650}
+.drMiddle{display:flex;flex-direction:column;min-width:0;min-height:0;border-inline:1px solid var(--line)}
+#drStage{position:relative;flex:1;overflow:hidden;background:#eee}
+#drStage.clear{background:conic-gradient(#f4f5f6 25%,white 25% 50%,#f4f5f6 50% 75%,white 75%) 0 0/22px 22px}
+#drView{width:100%;height:100%;position:absolute;inset:0;touch-action:none;cursor:grab}
+#drView:active{cursor:grabbing}
+#drViews,.drDelta{display:flex;align-items:center;gap:3px;padding:4px;border-radius:10px;background:#fffffff5;box-shadow:0 2px 10px #14273412;position:absolute;left:50%;transform:translateX(-50%)}
+#drViews{top:12px}.drDelta{bottom:12px}
+#drViews button,.drDelta button{font-size:12px;padding:6px 10px;height:31px}#drPlay{color:var(--em)}
+#drZoom{min-width:58px}
+#drHint{text-align:center;background:#f8f9fa;color:#536372;font-size:11.5px;padding:9px}
+#drConfig section{padding:16px 18px;border-bottom:1px solid var(--line)}
+#drConfig section>label,.drRow>label{font-size:13px;display:block;font-weight:650}
+#drConfig section>select{width:100%;margin-top:7px}
+.drSample,.drRow,.drFoot{display:flex;align-items:center;gap:10px}
+.drSample{margin-top:12px}.drSample>div{min-width:0}.drSample b{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.drSample span,#drPartNote,#drStatus{font-size:12px;color:var(--dim)}
+#drPartNote{font-size:11.5px;margin:9px 0 0}
+#drPattern{width:48px;height:48px;border-radius:6px;border:1px solid var(--line)}
+.drRow{justify-content:space-between;margin-top:9px}
+#drConfig input[type=color]{width:40px;height:30px;padding:2px;cursor:pointer}
+.drRow select{flex:1}.drRow select#drBg{flex:0 1 61%}
+#drFields{padding:0;border:0;margin:12px 0}
+.drField{display:grid;grid-template-columns:51px minmax(36px,1fr) 58px 19px;gap:6px;align-items:center;font-size:12px;margin-block:7px}
+.drField input[type=range]{width:100%;margin:0;padding:0;accent-color:var(--em);cursor:pointer}
+.drField input[type=number]{text-align:right;padding:5px 3px;width:100%;font-variant-numeric:tabular-nums}
+.drRow button{background:var(--sheet);font-size:11.5px;padding:7px}
+#drConfig section:last-child .drRow:first-child{margin-top:0}
+.drFoot{border-top:1px solid var(--line);padding:12px 19px}
+.drFoot button{padding:9px 14px}
+@media(max-width:1210px){.drMain{grid-template-columns:181px minmax(0,1fr) 272px}#drConfig section{padding-inline:12px}#drMenu{padding-inline:7px}#drMenu button{font-size:12px}.drFoot{gap:6px}.drFoot button{padding-inline:9px}#drStatus{font-size:11px}#drViews button{padding-inline:7px}}
+@media(max-height:810px){#drConfig section{padding-block:11px}.drFoot{padding-block:8px}.drField{margin-block:5px}#drFields{margin-block:8px}#drMenu button{padding-block:6px}#drConfig select{padding-block:5px}#drPartNote{line-height:1.3}.drSample{margin-top:8px}#drViews{top:8px}.drDelta{bottom:8px}}
+@media(max-width:960px){#dressBtn span{display:none}#drCaption{display:none}#drViews button{font-size:11px;padding-inline:5px}}
+@media(max-width:850px){#dressBox[open]{overflow:auto}.drMain{grid-template-columns:38% 62%;flex:none}.drMiddle{grid-area:1/1/2/3;height:68dvh;min-height:365px}#drMenu,#drConfig{max-height:620px}#drMenu button{white-space:normal;text-align:left}#drMenu button svg{display:none}.drFoot{background:white;position:sticky;bottom:0;flex-wrap:wrap;padding-inline:8px;justify-content:center}#drStatus{width:100%;text-align:center}.drFoot .spacer{display:none}.drFoot button{font-size:11.5px}#drConfig section{padding:9px}}
+@media(max-width:580px){.drMain{grid-template-columns:35% 65%}.drFoot svg,#drSave svg,#cfMock svg{display:none}.drFoot button{padding-inline:5px}.drField{grid-template-columns:45px minmax(18px,1fr) 46px 16px;gap:4px}.drRow button{padding:6px 3px;font-size:10px}.drRow button svg{display:none}#drMenu h4{font-size:9px}#drMenu button{padding-inline:3px;font-size:11px}#drZoom{min-width:36px}.drDelta button{padding-inline:6px}#cfMock{font-size:11px}#dressBox .cfBrand{margin-right:auto}#dressBtn{padding-inline:4px}}
