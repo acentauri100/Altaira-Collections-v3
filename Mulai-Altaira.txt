@@ -1,0 +1,34 @@
+ALTAIRA COLLECTION   /   STUDIO BATIK 5.1
+Foto Produk untuk PC
+
+Ekstrak ZIP terlebih dahulu. Buka folder Altaira-Studio dan klik dua kali
+index.html dengan Chrome atau Edge. Di Windows, Start-Altaira.bat juga dapat
+digunakan. Aplikasi berjalan tanpa internet.
+
+Tekan U untuk Foto Produk. Klik gambar produk untuk menampilkan model lain.
+Centang produk untuk mengunduh beberapa PNG dalam satu ZIP.
+Tekan J untuk Mockup 3D atau K untuk Kain & Cetak.
+
+Coba 24 contoh dari galeri
+- Lihat Altaira_Galeri_Foto_Produk_5_1.pdf atau folder Galeri-JPG.
+- Pilih Berkas > Buka proyek dari editor Altaira.
+- Buka berkas bernomor sama di Galeri-Proyek, lalu tekan U.
+- Simpan proyek untuk menyimpan perubahan.
+
+Pemakai versi sebelumnya
+Unduh cadangan .altaira.json dengan Ctrl+S di versi lama terlebih dahulu.
+Buka proyek itu di versi 5.1 untuk memuat katalog dan desain. Berkas HTML
+yang berbeda dapat memakai ruang penyimpanan peramban yang berbeda.
+
+Lihat README.md untuk cara memakai kuas, memilih warna, dan mengatur skala.
+Foto Produk memakai template statis buatan AI. Untuk produksi, gunakan cetak
+sampel 1:1 dari Kain & Cetak dan cocokkan dengan kain serta pola jahit.
+
+Riwayat Git lokal
+Untuk mengembangkan kode, jalankan di folder yang memuat file panduan ini.
+Git bersifat opsional dan aplikasi tetap berjalan tanpa Git.
+
+git clone --branch main Riwayat-Git/Altaira_Studio.bundle Altaira-Git
+git -C Altaira-Git log --oneline
+
+Tidak ada unggahan ke GitHub.
